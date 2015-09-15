@@ -1,1 +1,1 @@
-Welcome to the variations-template-theme wiki!
+The Variations Template Theme (VTT) is designed to be easily extended by either a child theme or plugin using variations and templates. Variations exist within the theme or are added via a plugin and can include custom CSS, functions, and templates. Templates are "parts" of the page as a whole, such as the header, footer, main, content, banner, header-menu, etc. This theme include two default variations: Light and Dark.
