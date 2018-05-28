@@ -14,7 +14,7 @@ The Variations Template Theme loads additional information outside the typical W
 			- **FILTER:** [vtt-valid-variations](http://github.com/clas-web/variations-template-theme/wiki/hooks#vtt-valid-variations)
 		4. The search folders are examined for variations within a variations folder.  Each folder within the variations folder is considered a variation.
 		5. The list of variations are filtered to only the valid variations determined earlier.
-		6. The current variation is detected using the the `vtt-variation` value in the theme_mods.  If no `vtt-variation` exists, then the first variation in the variation list is used.  If no variations are in the filtered list, then default is used.
+		6. The current variation is detected using the the `vtt-variation` value in the theme_mods.  If no `vtt-variation` exists, then the first variation in the variation list is used.  If no variations are in the filtered list, then light is used.
 		7. The `functions.php` of each variation is loaded.
 		8. The `vtt-update-db` action is called to allow any varitions to update the database, if needed.
 			- **ACTION:** [vtt-update-db](http://github.com/clas-web/variations-template-theme/wiki/hooks#vtt-update-db)
