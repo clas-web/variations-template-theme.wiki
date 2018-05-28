@@ -23,4 +23,5 @@ Several custom Theme customizer controls are included with the VTT.
 
 - ***Variation:*** Allows for the selection of the current variation.
 - ***Color Picker Alpha:*** A custom color picker that allow for rgba value.
-- ***Header Position:*** The default variation contains a control for moving the title box for the header to various positions, such as 'top left', 'above center', or 'bottom right'.  
+- ***Header Image Type:*** Allows image or slider type headers constrained to the content width or stretched to full window width.  Also allows header image to be set only on the home page.
+- ***Header Title Position:*** The default variation contains a control for moving the title box for the header to various positions, such as 'top left', 'above center', or 'bottom right'.  
