@@ -8,7 +8,7 @@
 - ***File:*** classes/config.php
 - ***Function:*** Config::init
 - ***Input:*** 
-	- ***$options:*** The valid variations, default is default and dark.
+	- ***$options:*** The valid variations, defaults are light and dark.
 - ***Output:*** The valid variations that are selectable in the the Theme Customizer.
 
 ### vtt-update-db
